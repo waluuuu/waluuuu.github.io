@@ -4,7 +4,7 @@ title: Home
 
 <section class="intro">
   <p class="eyebrow">WalUU</p>
-  <h1>写一点正在学的东西。</h1>
+  <h1>写一点正在学的东西，争取做到每日一更。</h1>
 </section>
 
 <section class="post-list" aria-labelledby="posts-title">
